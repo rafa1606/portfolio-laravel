@@ -4,8 +4,9 @@
 
 @section('content')
 <div class="page-shell">
-    <p class="eyebrow">03 / Selected work</p>
-    <h1>Projects</h1>
+    <x-page-intro label="proyek" title="Semua proyek." :back="route('home')" back-label="Kembali ke beranda">
+        Cari berdasarkan kata kunci, kategori, atau teknologi yang dipakai.
+    </x-page-intro>
 
     <form action="{{ route('projects') }}" method="GET" class="filter-bar filter-bar-public" role="search">
         <input type="search" name="search" value="{{ $search }}" placeholder="Cari project" aria-label="Cari project" class="form-input">
@@ -27,37 +28,26 @@
             <option value="az" @selected(in_array(request('sort'), ['az', 'judul'], true))>A-Z</option>
             <option value="tanggal" @selected(request('sort') === 'tanggal')>Tanggal project</option>
         </select>
-        <button type="submit" class="button">Cari</button>
+        <button type="submit" class="button">
+            <x-icon name="search" :size="16" />
+            Cari
+        </button>
         <a href="{{ route('projects') }}" class="button button-outline">Reset</a>
     </form>
 
-    <p class="muted result-count">{{ $projects->total() }} hasil ditemukan</p>
+    <p class="muted result-count" role="status">{{ $projects->total() }} hasil ditemukan</p>
 
-    <div class="project-grid">
-        @forelse ($projects as $project)
-        <a class="info-card project-card" href="{{ route('projects.show', $project) }}">
-            @if ($project->thumbnail)
-            <img class="thumb" src="{{ asset('storage/' . $project->thumbnail) }}" alt="{{ $project->name }}">
-            @else
-            <div class="thumb"></div>
-            @endif
-            <div class="project-card-body">
-                <p class="eyebrow">{{ $project->category->name }}</p>
-                <h3>{{ $project->name }}</h3>
-                <p>{{ $project->short_description ?: \Illuminate\Support\Str::limit((string) $project->description, 100) }}</p>
-                @if ($project->technologies->isNotEmpty())
-                <div class="tech-list">
-                    @foreach ($project->technologies as $technology)
-                    <span class="tech-badge">{{ $technology->name }}</span>
-                    @endforeach
-                </div>
-                @endif
-            </div>
-        </a>
-        @empty
-        <div class="empty-state" style="grid-column: 1 / -1;">Tidak ada project yang cocok.</div>
-        @endforelse
-    </div>
+    @if ($projects->isEmpty())
+    <div class="empty-state catalog-empty">Tidak ada project yang cocok.</div>
+    @else
+    <ul class="catalog-grid">
+        @foreach ($projects as $project)
+        <li>
+            @include('partials.project-card', ['project' => $project, 'heading' => 'h2', 'withTech' => true])
+        </li>
+        @endforeach
+    </ul>
+    @endif
 
     <div class="pagination-wrap">
         {{ $projects->links() }}

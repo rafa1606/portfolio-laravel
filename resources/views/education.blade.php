@@ -3,13 +3,16 @@
 @section('title', 'Education - Portfolio')
 
 @section('content')
-        <div class="page-shell">
-        <p class="eyebrow">02 / Learning path</p>
-        <h1>Riwayat Pendidikan</h1>
-        <div class="info-card" style="margin-top: 36px; max-width: 760px;">
-            <p class="eyebrow">2025 - sekarang</p>
-            <h2>Teknologi Rekayasa Perangkat Lunak</h2>
-            <p class="muted">Sekolah Vokasi, Universitas Gadjah Mada</p>
-        </div>
+    <div class="page-shell">
+        <x-page-intro label="pendidikan" title="Riwayat pendidikan." />
+
+        <ol class="timeline education-timeline">
+            <li class="timeline-item" data-reveal>
+                <span class="timeline-dot" aria-hidden="true"><x-icon name="graduation-cap" :size="16" /></span>
+                <p class="timeline-period">2025 - sekarang</p>
+                <h2 class="timeline-role">Teknologi Rekayasa Perangkat Lunak</h2>
+                <p class="timeline-org">Sekolah Vokasi, Universitas Gadjah Mada</p>
+            </li>
+        </ol>
     </div>
 @endsection

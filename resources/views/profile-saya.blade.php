@@ -4,12 +4,21 @@
 
 @section('content')
     <div class="page-shell">
-        <p class="eyebrow">Akun / Profil</p>
-        <h1>Profil Saya</h1>
-        <div class="section-grid">
-            <article class="info-card"><h3>Nama</h3><p>{{ Auth::user()->name }}</p></article>
-            <article class="info-card"><h3>Email</h3><p>{{ Auth::user()->email }}</p></article>
-            <article class="info-card"><h3>Peran</h3><p>{{ Auth::user()->role }}</p></article>
-        </div>
+        <x-page-intro label="akun" title="Profil saya." />
+
+        <dl class="profile-grid">
+            <div class="info-card">
+                <dt>Nama</dt>
+                <dd>{{ Auth::user()->name }}</dd>
+            </div>
+            <div class="info-card">
+                <dt>Email</dt>
+                <dd>{{ Auth::user()->email }}</dd>
+            </div>
+            <div class="info-card">
+                <dt>Peran</dt>
+                <dd>{{ Auth::user()->role }}</dd>
+            </div>
+        </dl>
     </div>
 @endsection
