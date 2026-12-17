@@ -6,6 +6,16 @@
     $paragraphs = $project->description
         ? array_values(array_filter(preg_split('/\R{2,}/', trim($project->description))))
         : [];
+
+    // gambar layar HP (portrait) ditampilkan utuh, bukan dipotong menjadi pita lebar
+    $isPortrait = function (?string $path): bool {
+        $file = $path ? storage_path('app/public/' . $path) : null;
+        $size = $file && is_file($file) ? @getimagesize($file) : false;
+
+        return $size && $size[1] > $size[0];
+    };
+    $coverPortrait = $isPortrait($project->thumbnail);
+    $galleryPortrait = $project->images->isNotEmpty() && $isPortrait($project->images->first()->image);
 @endphp
 
 @section('content')
@@ -58,7 +68,9 @@
     </header>
 
     @if ($project->thumbnail)
-    <img class="case-cover" src="{{ asset('storage/' . $project->thumbnail) }}" alt="{{ $project->name }}" decoding="async">
+    <div @class(['case-cover', 'is-portrait' => $coverPortrait])>
+        <img src="{{ asset('storage/' . $project->thumbnail) }}" alt="{{ $project->name }}" decoding="async">
+    </div>
     @endif
 
     @if ($paragraphs)
@@ -86,7 +98,7 @@
     @if ($project->images->isNotEmpty())
     <section class="case-block" aria-labelledby="case-gallery">
         <h2 id="case-gallery">Galeri</h2>
-        <ul class="shot-grid">
+        <ul @class(['shot-grid', 'is-portrait' => $galleryPortrait])>
             @foreach ($project->images as $img)
             <li>
                 <figure class="shot">
