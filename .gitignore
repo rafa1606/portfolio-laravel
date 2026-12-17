@@ -30,3 +30,7 @@ Thumbs.db
 .mcp.json
 boost.json
 /storage/debugbar
+
+AGENTS.md
+CLAUDE.md
+/.kilo
