@@ -24,6 +24,6 @@ class DatabaseSeeder extends Seeder
             'role' => 'user',
         ]);
 
-        $this->call([PostTableSeeder::class, PostRandomSeeder::class, PortfolioSeeder::class]);
+        $this->call([PostTableSeeder::class, PostRandomSeeder::class, PortfolioSeeder::class, RealProjectSeeder::class]);
     }
 }
