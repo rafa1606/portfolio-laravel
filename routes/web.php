@@ -29,6 +29,10 @@ Route::get('/projects/{project:slug}', [PortfolioController::class, 'show'])->na
 Route::get('/profile-saya', fn() => view('profile-saya'))
     ->middleware('auth')
     ->name('profile.saya');
+// route bernama `dashboard` dipakai controller bawaan Breeze (verifikasi email, konfirmasi password)
+Route::get('/dashboard', function () {
+    return redirect()->route(request()->user()->role === 'admin' ? 'admin.dashboard.index' : 'home');
+})->middleware('auth')->name('dashboard');
 
 Route::middleware(['auth', 'admin'])->group(function () {
     Route::get('posts/trash', [PostController::class, 'trash'])->name('posts.trash');
