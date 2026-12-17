@@ -29,50 +29,228 @@ class PortfolioSeeder extends Seeder
 
         // project_date sengaja ada yang null untuk menguji sorting tanggal
         $data = [
-            ['Portfolio Website', 'Web', 'published', '2026-03-10', true, ['Laravel', 'Tailwind CSS'],
+            [
+                'Portfolio Website',
+                'Web',
+                'published',
+                '2026-03-10',
+                true,
+                ['Laravel', 'Tailwind CSS'],
                 'Website portfolio personal untuk menampilkan project dan skill.',
-                'Website portfolio personal dengan Laravel dan Blade. Memuat halaman profil, daftar project, dan dashboard admin.'],
-            ['Sistem Informasi Sederhana', 'Web', 'draft', null, false, ['Laravel', 'MySQL'],
+                'Website portfolio personal dengan Laravel dan Blade. Memuat halaman profil, daftar project, dan dashboard admin.'
+            ],
+            [
+                'Sistem Informasi Sederhana',
+                'Web',
+                'draft',
+                null,
+                false,
+                ['Laravel', 'MySQL'],
                 'Sistem informasi sederhana, masih dalam pengembangan.',
-                'Masih dalam tahap pengembangan. Rencananya mengelola data master dan laporan sederhana.'],
-            ['Aplikasi Kasir Laravel', 'Web', 'published', '2026-01-20', false, ['Laravel', 'MySQL', 'Tailwind CSS'],
+                'Masih dalam tahap pengembangan. Rencananya mengelola data master dan laporan sederhana.'
+            ],
+            [
+                'Aplikasi Kasir Laravel',
+                'Web',
+                'published',
+                '2026-01-20',
+                false,
+                ['Laravel', 'MySQL', 'Tailwind CSS'],
                 'Aplikasi kasir untuk usaha kecil dengan laporan penjualan harian.',
-                'Aplikasi kasir berbasis web yang mencatat transaksi, stok barang, dan laporan penjualan harian untuk usaha kecil.'],
-            ['Blog Pribadi dengan Laravel', 'Web', 'published', '2025-11-05', false, ['Laravel', 'Tailwind CSS'],
+                'Aplikasi kasir berbasis web yang mencatat transaksi, stok barang, dan laporan penjualan harian untuk usaha kecil.'
+            ],
+            [
+                'Blog Pribadi dengan Laravel',
+                'Web',
+                'published',
+                '2025-11-05',
+                false,
+                ['Laravel', 'Tailwind CSS'],
                 'Blog pribadi dengan fitur tulis, edit, dan arsip artikel.',
-                'Blog pribadi yang dibangun dengan Laravel, lengkap dengan CRUD artikel, soft delete, dan paginasi.'],
-            ['Toko Online Laravel', 'Web', 'published', '2026-05-18', true, ['Laravel', 'MySQL'],
+                'Blog pribadi yang dibangun dengan Laravel, lengkap dengan CRUD artikel, soft delete, dan paginasi.'
+            ],
+            [
+                'Toko Online Laravel',
+                'Web',
+                'published',
+                '2026-05-18',
+                true,
+                ['Laravel', 'MySQL'],
                 'Toko online dengan katalog produk, keranjang, dan checkout.',
-                'Toko online sederhana dengan katalog produk, keranjang belanja, dan alur checkout. Dibuat sebagai latihan relasi database di Laravel.'],
-            ['Company Profile Tailwind', 'Web', 'published', null, false, ['Tailwind CSS', 'MySQL'],
+                'Toko online sederhana dengan katalog produk, keranjang belanja, dan alur checkout. Dibuat sebagai latihan relasi database di Laravel.'
+            ],
+            [
+                'Company Profile Tailwind',
+                'Web',
+                'published',
+                null,
+                false,
+                ['Tailwind CSS', 'MySQL'],
                 'Halaman company profile yang responsif dengan Tailwind CSS.',
-                'Halaman company profile responsif yang dirancang mobile first, memakai utility class dari Tailwind CSS.'],
+                'Halaman company profile responsif yang dirancang mobile first, memakai utility class dari Tailwind CSS.'
+            ],
 
-            ['Aplikasi Mobile Flutter', 'Mobile', 'published', '2026-02-14', true, ['Flutter', 'Firebase'],
+            [
+                'Aplikasi Mobile Flutter',
+                'Mobile',
+                'published',
+                '2026-02-14',
+                true,
+                ['Flutter', 'Firebase'],
                 'Aplikasi mobile sederhana dengan Flutter dan Firebase.',
-                'Aplikasi mobile sederhana dengan Flutter. Data tersimpan di Firebase sehingga bisa diakses dari beberapa perangkat.'],
-            ['Aplikasi Catatan Harian', 'Mobile', 'published', '2025-09-30', false, ['Flutter', 'Firebase'],
+                'Aplikasi mobile sederhana dengan Flutter. Data tersimpan di Firebase sehingga bisa diakses dari beberapa perangkat.'
+            ],
+            [
+                'Aplikasi Catatan Harian',
+                'Mobile',
+                'published',
+                '2025-09-30',
+                false,
+                ['Flutter', 'Firebase'],
                 'Aplikasi catatan harian dengan sinkronisasi ke cloud.',
-                'Aplikasi pencatat kegiatan harian dengan pengingat dan sinkronisasi data ke cloud.'],
-            ['Tracker Olahraga', 'Mobile', 'published', null, false, ['Flutter', 'Firebase'],
+                'Aplikasi pencatat kegiatan harian dengan pengingat dan sinkronisasi data ke cloud.'
+            ],
+            [
+                'Tracker Olahraga',
+                'Mobile',
+                'published',
+                null,
+                false,
+                ['Flutter', 'Firebase'],
                 'Pencatat aktivitas olahraga dan target mingguan.',
-                'Aplikasi untuk mencatat aktivitas olahraga, durasi, dan target mingguan beserta grafik progres.'],
-            ['Aplikasi Chat Realtime', 'Mobile', 'draft', '2026-06-01', false, ['Flutter', 'Firebase'],
+                'Aplikasi untuk mencatat aktivitas olahraga, durasi, dan target mingguan beserta grafik progres.'
+            ],
+            [
+                'Aplikasi Chat Realtime',
+                'Mobile',
+                'draft',
+                '2026-06-01',
+                false,
+                ['Flutter', 'Firebase'],
                 'Aplikasi chat realtime, masih berupa draft.',
-                'Prototipe aplikasi chat realtime memakai Firebase. Belum dipublikasikan.'],
+                'Prototipe aplikasi chat realtime memakai Firebase. Belum dipublikasikan.'
+            ],
 
-            ['Klasifikasi Gambar', 'AI/ML', 'published', '2025-12-12', false, ['Python', 'TensorFlow'],
+            [
+                'Klasifikasi Gambar',
+                'AI/ML',
+                'published',
+                '2025-12-12',
+                false,
+                ['Python', 'TensorFlow'],
                 'Eksperimen klasifikasi gambar dengan model deep learning.',
-                'Eksperimen klasifikasi gambar dengan model deep learning yang dilatih memakai dataset publik, lengkap dengan evaluasi akurasi.'],
-            ['Chatbot Layanan Kampus', 'AI/ML', 'published', '2026-04-22', true, ['Python', 'Laravel'],
+                'Eksperimen klasifikasi gambar dengan model deep learning yang dilatih memakai dataset publik, lengkap dengan evaluasi akurasi.'
+            ],
+            [
+                'Chatbot Layanan Kampus',
+                'AI/ML',
+                'published',
+                '2026-04-22',
+                true,
+                ['Python', 'Laravel'],
                 'Chatbot untuk menjawab pertanyaan seputar layanan kampus.',
-                'Chatbot yang menjawab pertanyaan umum layanan kampus. Model berjalan di Python dan dipanggil dari aplikasi Laravel lewat API.'],
-            ['Prediksi Harga Rumah', 'AI/ML', 'published', '2026-02-28', false, ['Python', 'TensorFlow'],
+                'Chatbot yang menjawab pertanyaan umum layanan kampus. Model berjalan di Python dan dipanggil dari aplikasi Laravel lewat API.'
+            ],
+            [
+                'Prediksi Harga Rumah',
+                'AI/ML',
+                'published',
+                '2026-02-28',
+                false,
+                ['Python', 'TensorFlow'],
                 'Model regresi untuk memprediksi harga rumah dari data properti.',
-                'Model regresi yang memprediksi harga rumah berdasarkan luas, lokasi, dan jumlah kamar.'],
-            ['Deteksi Hoaks Berita', 'AI/ML', 'published', null, false, ['Python', 'TensorFlow', 'MySQL'],
+                'Model regresi yang memprediksi harga rumah berdasarkan luas, lokasi, dan jumlah kamar.'
+            ],
+            [
+                'Deteksi Hoaks Berita',
+                'AI/ML',
+                'published',
+                null,
+                false,
+                ['Python', 'TensorFlow', 'MySQL'],
                 'Klasifikasi teks berita untuk mendeteksi indikasi hoaks.',
-                'Klasifikasi teks berita berbahasa Indonesia untuk mendeteksi indikasi hoaks, dengan hasil disimpan ke database.'],
+                'Klasifikasi teks berita berbahasa Indonesia untuk mendeteksi indikasi hoaks, dengan hasil disimpan ke database.'
+            ],
+            [
+                'Sistem Reservasi Kos',
+                'Web',
+                'published',
+                '2026-06-14',
+                true,
+                ['Laravel', 'MySQL', 'Tailwind CSS'],
+                'Website reservasi kamar kos dengan pencarian dan filter harga.',
+                'Website reservasi kos yang memungkinkan pengunjung mencari kamar, melihat fasilitas, dan mengirim permintaan booking ke pemilik.'
+            ],
+            [
+                'Dashboard Penjualan',
+                'Web',
+                'published',
+                '2026-07-02',
+                false,
+                ['Laravel', 'MySQL'],
+                'Dashboard ringkasan penjualan dengan grafik per bulan.',
+                'Dashboard internal yang merangkum penjualan harian dan bulanan dalam bentuk tabel dan grafik sederhana.'
+            ],
+            [
+                'Landing Page Event Kampus',
+                'Web',
+                'published',
+                '2026-08-09',
+                false,
+                ['Tailwind CSS'],
+                'Landing page pendaftaran event kampus yang responsif.',
+                'Halaman pendaftaran event kampus dengan jadwal acara, profil pembicara, dan formulir kontak panitia.'
+            ],
+            [
+                'API Katalog Produk',
+                'Web',
+                'published',
+                '2026-04-08',
+                false,
+                ['Laravel', 'MySQL'],
+                'REST API katalog produk dengan pagination dan rate limit.',
+                'REST API untuk katalog produk yang mengembalikan JSON, mendukung pagination, dan dibatasi dengan rate limiting.'
+            ],
+            [
+                'Aplikasi Pemesanan Makanan',
+                'Mobile',
+                'published',
+                '2026-05-03',
+                false,
+                ['Flutter', 'Firebase'],
+                'Aplikasi pemesanan makanan dengan keranjang dan riwayat pesanan.',
+                'Aplikasi mobile untuk memesan makanan dari beberapa kedai, lengkap dengan keranjang, status pesanan, dan riwayat transaksi.'
+            ],
+            [
+                'Aplikasi Peta Sampah',
+                'Mobile',
+                'published',
+                '2026-09-18',
+                true,
+                ['Flutter', 'Firebase'],
+                'Aplikasi pemetaan titik sampah berbasis laporan pengguna.',
+                'Aplikasi yang memungkinkan pengguna melaporkan titik sampah beserta foto dan lokasi, lalu menampilkannya pada peta.'
+            ],
+            [
+                'Pengenalan Gestur Tangan',
+                'AI/ML',
+                'published',
+                '2026-03-27',
+                false,
+                ['Python', 'TensorFlow'],
+                'Model pengenalan gestur tangan dari kamera secara realtime.',
+                'Eksperimen pengenalan gestur tangan dengan model deep learning yang membaca video kamera dan menampilkan hasil klasifikasi.'
+            ],
+            [
+                'Analisis Sentimen Ulasan',
+                'AI/ML',
+                'published',
+                '2025-10-21',
+                false,
+                ['Python'],
+                'Klasifikasi sentimen ulasan produk berbahasa Indonesia.',
+                'Model klasifikasi teks yang mengelompokkan ulasan produk menjadi sentimen positif, netral, atau negatif.'
+            ],
         ];
 
         $jumlah = count($data);
@@ -86,15 +264,15 @@ class PortfolioSeeder extends Seeder
                 'status' => $status,
                 'project_date' => $tanggal,
                 'is_featured' => $unggulan,
-                'project_url' => $status === 'published' && $unggulan ? 'https://example.com/projects/'.Str::slug($name) : null,
-                'repository_url' => $status === 'published' && $unggulan ? 'https://example.com/repo/'.Str::slug($name) : null,
+                'project_url' => $status === 'published' && $unggulan ? 'https://example.com/projects/' . Str::slug($name) : null,
+                'repository_url' => $status === 'published' && $unggulan ? 'https://example.com/repo/' . Str::slug($name) : null,
             ]);
 
             // created_at dibuat berbeda per project supaya urutan Terbaru dan Terlama terlihat jelas
             $project->created_at = now()->subDays($jumlah - $i);
             $project->save();
 
-            $project->technologies()->attach(array_map(fn ($t) => $teknologi[$t]->id, $tech));
+            $project->technologies()->attach(array_map(fn($t) => $teknologi[$t]->id, $tech));
         }
     }
 }
