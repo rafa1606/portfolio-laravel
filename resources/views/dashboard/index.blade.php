@@ -19,13 +19,13 @@
 
     <div class="stat-grid">
         <x-stat-card label="Projects" :value="$totalProjects" />
-        <x-stat-card label="Published" :value="$publishedProjects" color="text-green-600" />
-        <x-stat-card label="Draft" :value="$draftProjects" color="text-amber-600" />
-        <x-stat-card label="Categories" :value="$totalCategories" color="text-purple-600" />
-        <x-stat-card label="Technologies" :value="$totalTechnologies" color="text-teal-600" />
-        <x-stat-card label="Skills" :value="$totalSkills" color="text-orange-600" />
-        <x-stat-card label="Messages" :value="$totalMessages" color="text-rose-600" />
-        <x-stat-card label="Belum Dibaca" :value="$unreadMessages" color="text-indigo-600" />
+        <x-stat-card label="Published" :value="$publishedProjects" />
+        <x-stat-card label="Draft" :value="$draftProjects" />
+        <x-stat-card label="Categories" :value="$totalCategories" />
+        <x-stat-card label="Technologies" :value="$totalTechnologies" />
+        <x-stat-card label="Skills" :value="$totalSkills" />
+        <x-stat-card label="Messages" :value="$totalMessages" />
+        <x-stat-card label="Belum Dibaca" :value="$unreadMessages" />
     </div>
 
     <div class="panel-grid">
