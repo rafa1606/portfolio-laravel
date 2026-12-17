@@ -49,6 +49,27 @@ document.querySelectorAll('[data-theme-toggle]').forEach((button) => {
     button.addEventListener('click', toggleTheme);
 });
 
+/* Animasi masuk saat digulir: elemen [data-reveal] diberi .is-visible sekali. */
+const revealItems = document.querySelectorAll('[data-reveal]');
+
+if (revealItems.length && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        { rootMargin: '0px 0px -10% 0px', threshold: 0.1 },
+    );
+
+    revealItems.forEach((item) => observer.observe(item));
+} else {
+    revealItems.forEach((item) => item.classList.add('is-visible'));
+}
+
 /* Menu navbar di layar sempit: tutup lewat Escape, klik di luar, atau saat layar melebar. */
 const menu = document.getElementById('nav-menu');
 const burger = document.querySelector('[data-nav-toggle]');
