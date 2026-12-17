@@ -1,0 +1,16 @@
+.git
+.github
+.vscode
+.idea
+.claude
+.kilo
+AGENTS.md
+CLAUDE.md
+.env
+.env.*
+node_modules
+vendor
+public/build
+public/storage
+public/hot
+storage/logs/*.log
