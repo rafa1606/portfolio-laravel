@@ -10,6 +10,7 @@
             <h1>Dashboard</h1>
         </div>
         <div class="post-heading-actions">
+            <a href="{{ route('admin.categories.index') }}" class="button button-outline">Kelola Kategori</a>
             <a href="{{ route('admin.contacts.index') }}" class="button button-outline">Messages</a>
             <a href="{{ route('admin.skills.index') }}" class="button button-outline">Kelola Skill</a>
             <a href="{{ route('admin.projects.index') }}" class="button">Kelola Project</a>
