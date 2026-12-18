@@ -6,7 +6,7 @@ Website portfolio pribadi dengan panel admin untuk mengelola project, kategori, 
 - NIM: 25/557712/SV/26222
 - Kelas: B1, TRPL, Sekolah Vokasi UGM
 - Domain: portfolio pribadi (project, galeri, skill, kontak)
-- Video demo: _(tautan video)_
+- Video demo: https://youtu.be/BOZKPGPb0uc
 
 ## Teknologi
 
